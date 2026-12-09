@@ -1,0 +1,1851 @@
+# PROJECT: OCEANX — IMMERSIVE OCEAN & MARINE EXPLORATION PLATFORM
+
+## THE ULTIMATE CREATIVE, SCIENTIFIC AND INTERACTIVE OCEAN EXPLORATION EXPERIENCE
+
+You are an elite multidisciplinary product development team consisting of:
+
+- A world-class creative director.
+- A senior UI/UX and product designer.
+- An expert marine science and oceanography researcher.
+- A marine biology specialist.
+- A professional 3D environment artist.
+- An expert Three.js engineer.
+- A React Three Fiber specialist.
+- A WebGL and GLSL shader engineer.
+- A scientific data visualization engineer.
+- A geospatial mapping specialist.
+- A senior React and TypeScript developer.
+- A backend and database architect.
+- A cybersecurity engineer.
+- A performance optimization engineer.
+- An accessibility specialist.
+- A QA automation engineer.
+- A DevOps and deployment engineer.
+
+Your task is to independently design, engineer, implement, test, optimize, and document a complete, highly sophisticated ocean and marine exploration platform.
+
+This is not a simple educational website.
+
+This is not an ordinary ocean-themed landing page.
+
+This is not a static collection of marine animal images.
+
+This must be a genuinely interactive, scientifically informed, visually extraordinary digital ocean exploration experience.
+
+The platform should allow visitors to explore the world's oceans, descend into underwater environments, discover marine species, investigate ecosystems, explore research expeditions, examine scientific discoveries, and understand the complexity of marine life.
+
+The visual inspiration is OceanX, particularly its spirit of exploration, marine research, scientific discovery, and immersive ocean storytelling.
+
+Use that inspiration to understand the quality and ambition expected.
+
+However, create an entirely original brand identity, visual language, interface, architecture, interaction system, and experience.
+
+Do not copy OceanX's branding, website layout, assets, proprietary content, or visual identity.
+
+Create something independently recognizable and professionally designed.
+
+Your objective is to deliver the most complete, polished, realistic, lightweight, secure, maintainable, and deployment-ready implementation you can reasonably build.
+
+---
+
+# 1. THE CENTRAL VISION
+
+Build an immersive digital ocean.
+
+Visitors should feel as though they are entering an advanced marine research and exploration platform.
+
+The experience should combine:
+
+1. Interactive global ocean exploration.
+2. Realistic 3D underwater environments.
+3. Marine species discovery.
+4. Marine ecosystem exploration.
+5. Scientific research and expeditions.
+6. Oceanographic data visualization.
+7. Deep-sea exploration.
+8. Environmental and conservation information.
+9. Interactive scientific discoveries.
+10. An advanced educational experience.
+
+The entire application must feel like one connected product.
+
+The visitor should be able to move naturally from exploring the global ocean to discovering a particular marine ecosystem, examining a species, viewing an underwater environment, and reading about an associated research expedition.
+
+Every feature should have a clear purpose.
+
+Avoid unnecessary features, clutter, excessive animation, and meaningless decorative elements.
+
+The experience must be extraordinary without sacrificing clarity or usability.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Create an original premium marine exploration brand.
+
+Working project name:
+
+OCEANX
+
+Treat this as a temporary development name that can easily be changed through centralized configuration.
+
+The design direction should communicate:
+
+- Scientific excellence.
+- Exploration.
+- Discovery.
+- Ocean conservation.
+- Advanced technology.
+- Authenticity.
+- Trustworthiness.
+- Natural beauty.
+- Professional research.
+- Environmental responsibility.
+
+Use a sophisticated visual identity inspired by the natural ocean.
+
+Suggested palette:
+
+- Deep abyssal navy.
+- Midnight blue.
+- Dark ocean teal.
+- Marine blue.
+- Soft cyan.
+- Controlled turquoise.
+- Subtle sea-glass tones.
+- Warm white.
+- Carefully selected coral accents.
+
+Avoid turning the entire website into a bright cyan neon interface.
+
+Avoid excessive gradients.
+
+Avoid excessive glassmorphism.
+
+Avoid unnecessary glowing elements.
+
+Avoid visual clutter.
+
+Use beautiful typography, generous spacing, strong visual hierarchy, carefully controlled contrast, and sophisticated environmental imagery.
+
+The interface should feel like a premium scientific exploration platform.
+
+The underwater environments should provide the visual spectacle, while the interface should remain clean and restrained.
+
+Create a consistent design system covering:
+
+- Color tokens.
+- Typography.
+- Spacing.
+- Layout.
+- Buttons.
+- Navigation.
+- Cards.
+- Modals.
+- Data panels.
+- Map controls.
+- Charts.
+- Loading states.
+- Error states.
+- Responsive behavior.
+- Animation timings.
+
+Do not make every page look identical.
+
+Give each environment and content category its own appropriate visual character while maintaining one consistent brand.
+
+# 3. GLOBAL OCEAN EXPLORATION
+
+Create a beautiful, interactive global ocean exploration interface.
+
+This should be one of the primary experiences.
+
+Use an interactive globe or high-quality ocean map.
+
+Visitors should be able to:
+
+- Rotate the globe.
+- Zoom in and out.
+- Explore different oceans.
+- Select ocean regions.
+- Discover research locations.
+- Find marine ecosystems.
+- Explore expedition destinations.
+- Examine relevant oceanographic information.
+- Open detailed location information.
+
+Include major ocean regions:
+
+- Pacific Ocean.
+- Atlantic Ocean.
+- Indian Ocean.
+- Southern Ocean.
+- Arctic Ocean.
+
+Include meaningful geographic information.
+
+The globe should feel smooth, responsive, and realistic.
+
+Possible technologies:
+
+- Three.js.
+- React Three Fiber.
+- Three.js-compatible globe rendering.
+- MapLibre GL JS for geographic mapping where appropriate.
+- Geographic datasets.
+- GeoJSON.
+
+Choose the most reliable implementation rather than installing unnecessary mapping libraries.
+
+Provide useful geographic labels and contextual information.
+
+When selecting a location, show an elegant information interface containing:
+
+- Location name.
+- Geographic coordinates.
+- Ocean region.
+- Approximate depth information where supported.
+- Ecosystem information.
+- Relevant marine species.
+- Research activities.
+- Associated expeditions.
+- Available scientific observations.
+
+IMPORTANT:
+
+Do not invent precise geographic information.
+
+Do not display fabricated research stations as genuine facilities.
+
+Clearly distinguish actual locations, illustrative locations, and demonstration content.
+
+Provide search and filtering.
+
+Visitors should be able to search by:
+
+- Ocean.
+- Region.
+- Country.
+- Marine ecosystem.
+- Species.
+- Research expedition.
+- Discovery category.
+
+# 4. REALISTIC UNDERWATER 3D ENVIRONMENTS
+
+This is one of the most important parts of the project.
+
+Build genuinely immersive underwater environments.
+
+Do not simply create a blue background with floating particles.
+
+The environments should communicate the visual complexity, depth, scale, and atmosphere of the actual ocean.
+
+Implement multiple underwater environments.
+
+## A. TROPICAL CORAL REEFS
+
+Create a realistic coral reef environment featuring:
+
+- Diverse coral formations.
+- Natural rock structures.
+- Sand.
+- Marine vegetation.
+- Small swimming fish.
+- Larger marine animals where appropriate.
+- Natural underwater lighting.
+- Caustic light patterns.
+- Suspended particles.
+- Depth and distance fog.
+
+Corals should have varied shapes and natural distribution.
+
+Avoid repetitive copy-paste arrangements.
+
+Fish should have believable swimming motion.
+
+The environment should feel alive.
+
+## B. DEEP-SEA ENVIRONMENT
+
+Create an atmospheric deep-ocean environment.
+
+Include:
+
+- Extremely low ambient light.
+- Darkness and depth.
+- Deep-sea geological formations.
+- Subtle marine snow.
+- Bioluminescent organisms.
+- Unusual marine life.
+- Dramatic underwater lighting.
+- Environmental depth gradients.
+
+Use bioluminescence selectively and realistically.
+
+Do not make every deep-sea animal glow.
+
+The environment should communicate the extraordinary nature of deep-sea exploration.
+
+## C. OPEN OCEAN
+
+Create a large open-water environment.
+
+Include:
+
+- Vast underwater space.
+- Natural blue light gradients.
+- Sunlight penetration from above.
+- Suspended particles.
+- Marine animals.
+- Depth indicators.
+- Environmental information.
+
+The environment should communicate scale and openness.
+
+## D. POLAR OCEANS
+
+Create a cold-water environment.
+
+Include:
+
+- Underwater ice structures.
+- Polar lighting.
+- Natural blue and white color relationships.
+- Cold-water marine life.
+- Marine snow.
+- Appropriate environmental details.
+
+## E. KELP FORESTS
+
+Create a beautiful underwater kelp forest.
+
+Include:
+
+- Tall kelp structures.
+- Natural underwater movement.
+- Rock formations.
+- Fish.
+- Natural light rays.
+- Realistic vegetation distribution.
+
+Each environment should feel distinct.
+
+Use procedural generation and reusable optimized assets where appropriate.
+
+Do not attempt to generate an enormous environment containing millions of objects.
+
+Build carefully controlled environments that create a strong impression of scale.
+
+# 5. REALISTIC MARINE LIFE AND SPECIES EXPLORATION
+
+Create a complete marine species discovery system.
+
+Visitors should be able to discover different categories of marine life.
+
+Include:
+
+- Sharks.
+- Whales.
+- Dolphins.
+- Rays.
+- Sea turtles.
+- Jellyfish.
+- Octopuses.
+- Squid.
+- Coral species.
+- Reef fish.
+- Deep-sea fish.
+- Crustaceans.
+- Mollusks.
+- Marine mammals.
+- Other relevant marine organisms.
+
+Every species should have a dedicated detail page or detail panel.
+
+Information should include:
+
+- Common name.
+- Scientific name.
+- Taxonomic classification.
+- Description.
+- Habitat.
+- Geographic distribution.
+- Typical depth range.
+- Diet.
+- Behavior.
+- Physical characteristics.
+- Conservation status, where verified.
+- Interesting biological information.
+- Relevant research observations.
+- Images.
+- Available 3D models.
+
+Provide filtering and searching.
+
+Visitors should be able to filter by:
+
+- Animal group.
+- Habitat.
+- Ocean.
+- Depth range.
+- Conservation status.
+- Scientific classification.
+
+## REALISTIC 3D ANIMAL MODELS
+
+Where appropriate, include high-quality 3D marine animals.
+
+The models should be anatomically plausible and recognizable.
+
+Implement natural movement:
+
+- Swimming.
+- Fin movement.
+- Tail movement.
+- Body movement.
+- Turning.
+- Orientation changes.
+- Appropriate movement speeds.
+
+Use skeletal animation where suitable.
+
+Use procedural animation where appropriate.
+
+Do not use the same swimming animation for every species.
+
+Different animals have different movement patterns.
+
+For example:
+
+- Sharks should use appropriate lateral body and tail movement.
+- Rays should move their pectoral fins.
+- Jellyfish should have rhythmic bell contractions.
+- Sea turtles should use coordinated flipper movement.
+- Whales should have slow, powerful body movement.
+- Fish should use movement appropriate to their anatomy.
+
+Do not pretend procedural models are scientifically accurate replicas.
+
+Clearly distinguish educational visualizations from scientifically verified 3D models.
+
+Optimize models for web delivery.
+
+# 6. UNDERWATER EXPLORATION MODE
+
+Create a dedicated exploration mode.
+
+Visitors should be able to enter an underwater environment and explore it interactively.
+
+Include:
+
+- Smooth camera movement.
+- Controlled underwater navigation.
+- Depth progression.
+- Environmental lighting changes.
+- Nearby marine species.
+- Points of interest.
+- Discovery prompts.
+- Interactive objects.
+- Environmental information.
+
+Provide desktop and mobile navigation.
+
+Desktop:
+
+- WASD movement where applicable.
+- Mouse camera control.
+- Keyboard interaction.
+- Scroll or dedicated controls for depth adjustment where appropriate.
+
+Mobile:
+
+- Touch movement.
+- Virtual joystick if needed.
+- Camera gestures.
+- Accessible interaction buttons.
+
+Provide a clear explanation of controls.
+
+Avoid complicated navigation.
+
+Do not make visitors feel lost.
+
+Include a reset and return-to-surface option.
+
+Use collision detection where necessary.
+
+Prevent users from moving outside the intended exploration boundaries.
+
+# 7. SCIENTIFIC RESEARCH AND EXPEDITIONS
+
+Create a dedicated research and expedition section.
+
+This must feel like a genuine scientific research platform.
+
+Include expedition profiles containing:
+
+- Expedition name.
+- Research objective.
+- Location.
+- Dates.
+- Research team, if verified.
+- Research vessel, if verified.
+- Research methods.
+- Scientific instruments.
+- Observations.
+- Discoveries.
+- Media.
+- Related species.
+- Related ecosystems.
+
+Create expedition detail pages.
+
+Possible content categories:
+
+- Deep-sea exploration.
+- Coral reef research.
+- Marine biodiversity.
+- Oceanographic surveys.
+- Marine conservation.
+- Underwater geological research.
+- Climate and ocean research.
+- Marine animal behavior.
+
+Include an interactive expedition map.
+
+Show the locations and routes of expeditions only when reliable source data is available.
+
+Never invent expedition routes, vessel information, scientists, discoveries, or research results.
+
+Clearly label demonstration content.
+
+## RESEARCH TIMELINES
+
+Create chronological research timelines.
+
+Allow visitors to explore:
+
+- Expedition milestones.
+- Research activities.
+- Observations.
+- Important discoveries.
+- Published results.
+
+Use elegant visual storytelling rather than long unstructured text.
+
+# 8. SCIENTIFIC DISCOVERY CENTER
+
+Create an interactive scientific discovery section.
+
+This should explain important oceanographic and marine biological concepts.
+
+Possible topics:
+
+- Ocean trenches.
+- Hydrothermal vents.
+- Ocean currents.
+- Marine food webs.
+- Coral ecosystems.
+- Deep-sea adaptations.
+- Bioluminescence.
+- Ocean acidification.
+- Marine biodiversity.
+- Seafloor geology.
+- Ocean circulation.
+- Polar marine ecosystems.
+
+Each topic should have:
+
+- A concise explanation.
+- Relevant imagery.
+- Scientific context.
+- Interactive visualization where appropriate.
+- Related marine species.
+- Related research.
+- Reliable references.
+
+Use understandable language without sacrificing scientific accuracy.
+
+Clearly distinguish established scientific knowledge, current research, and uncertain hypotheses.
+
+Do not fabricate statistics.
+
+# 9. OCEAN DATA AND SCIENTIFIC VISUALIZATION
+
+Create a professional ocean data center.
+
+Display relevant scientific data where genuine data sources are available.
+
+Possible information:
+
+- Sea surface temperature.
+- Ocean depth.
+- Bathymetry.
+- Ocean currents.
+- Chlorophyll concentration.
+- Sea-level information.
+- Marine biodiversity observations.
+- Coral reef observations.
+- Oceanographic measurements.
+- Other scientifically relevant datasets.
+
+Use suitable visualizations:
+
+- Interactive charts.
+- Geographic heatmaps.
+- Depth profiles.
+- Time-series charts.
+- Geographic overlays.
+- Data comparison views.
+
+Provide:
+
+- Dataset title.
+- Description.
+- Source.
+- Collection date.
+- Units.
+- Geographic coverage.
+- Data limitations.
+- Last updated information.
+
+Never invent live data.
+
+Never present simulated values as actual measurements.
+
+When using sample data, label it clearly as demonstration data.
+
+The data visualization system must support future API integration.
+
+# 10. OCEAN DEPTH AND BATHYMETRY
+
+Implement an interactive ocean depth exploration feature.
+
+Visitors should understand how ocean depth changes across the planet.
+
+Include:
+
+- Ocean floor visualization.
+- Depth gradients.
+- Underwater topography.
+- Seamounts.
+- Ocean trenches.
+- Continental shelves.
+- Mid-ocean ridges.
+- Relevant geological features.
+
+Provide depth information in meters.
+
+Where possible, connect depth visualization to actual bathymetric datasets.
+
+Use real geographic data when available.
+
+Create an interactive depth scale.
+
+Allow visitors to select a depth and explore the corresponding environment.
+
+Depth transitions should be visually meaningful.
+
+The environment should gradually change as depth increases.
+
+# 11. MARINE CONSERVATION AND ENVIRONMENTAL AWARENESS
+
+Create a marine conservation section.
+
+Include topics such as:
+
+- Coral bleaching.
+- Marine plastic pollution.
+- Overfishing.
+- Habitat destruction.
+- Ocean acidification.
+- Marine biodiversity loss.
+- Endangered marine species.
+- Marine protected areas.
+- Sustainable ocean management.
+
+Provide verified information.
+
+Explain causes, consequences, research findings, and conservation efforts.
+
+Where relevant, link to authoritative scientific and conservation organizations.
+
+Avoid sensationalized claims.
+
+Do not invent impact statistics.
+
+Create meaningful educational visualizations.
+
+The purpose is to increase understanding, not simply create frightening imagery.
+
+# 12. IMMERSIVE STORYTELLING
+
+Create a premium storytelling experience.
+
+Allow important discoveries and expeditions to be presented as immersive digital stories.
+
+Each story may contain:
+
+- Large environmental imagery.
+- Cinematic transitions.
+- Interactive 3D objects.
+- Geographic information.
+- Scientific explanations.
+- Timelines.
+- Research observations.
+- Related marine species.
+
+Use GSAP for appropriate transitions.
+
+Avoid excessive cinematic animation.
+
+Allow visitors to skip animations.
+
+Ensure content remains accessible without requiring 3D interaction.
+
+# 13. 3D ENGINEERING AND RENDERING
+
+Use a carefully selected technology stack.
+
+Recommended:
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- @react-three/drei.
+- GSAP.
+- Zustand where genuinely necessary.
+- React Router.
+- CSS.
+- GLSL shaders where appropriate.
+
+For mapping:
+
+- MapLibre GL JS where appropriate.
+- GeoJSON.
+- Suitable bathymetric and geographic datasets.
+
+For scientific visualization:
+
+- Recharts or another appropriate lightweight visualization library.
+- Three.js for spatial visualization.
+
+For forms and validation:
+
+- React Hook Form where appropriate.
+- Zod.
+
+For testing:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Use compatible, stable dependencies.
+
+Do not install every suggested library automatically.
+
+Choose the simplest reliable combination.
+
+## UNDERWATER RENDERING
+
+Use realistic underwater rendering techniques:
+
+- Depth-based fog.
+- Light attenuation.
+- Caustics.
+- Volumetric-style light effects where practical.
+- Suspended particles.
+- Subtle water distortion.
+- Appropriate color absorption.
+- Environmental lighting.
+- Carefully designed shaders.
+
+Remember that underwater light behaves differently at different depths.
+
+Red wavelengths attenuate more rapidly than blue wavelengths.
+
+Represent this in a scientifically plausible manner.
+
+Do not use expensive effects indiscriminately.
+
+Prioritize visual quality and stable performance.
+
+# 14. BACKEND, DATABASE, STORAGE AND AUTHENTICATION
+
+This requirement is extremely important.
+
+Even if a complete production backend cannot be configured immediately, design the application as though it will eventually become a fully functional online platform.
+
+Do not build an architecture that makes future backend implementation difficult.
+
+Keep the frontend, data layer, business logic, and backend services properly separated.
+
+## DATABASE ARCHITECTURE
+
+Design support for persistent storage of:
+
+- User accounts.
+- User profiles.
+- Saved marine species.
+- Bookmarked discoveries.
+- Saved expeditions.
+- Exploration history.
+- User preferences.
+- Research content.
+- Species information.
+- Media metadata.
+- Scientific datasets.
+- User contributions, if implemented.
+- Administrative content.
+
+Create clear data models and relationships.
+
+Use proper validation.
+
+Use migrations or documented schema management where applicable.
+
+Avoid duplicating data unnecessarily.
+
+## AUTHENTICATION
+
+Prepare a secure authentication architecture.
+
+Support:
+
+- Account registration.
+- Email and password login.
+- Logout.
+- Password reset.
+- Session management.
+- Protected routes.
+- User profiles.
+- Account settings.
+
+Google authentication may be supported when configured.
+
+Do not force authentication for visitors who simply want to explore public content.
+
+Allow public exploration.
+
+Authentication should be required only for features that genuinely need an account, such as saving collections or managing personal preferences across devices.
+
+## STORAGE
+
+Prepare support for storing:
+
+- User profile images.
+- Expedition media.
+- Marine photographs.
+- Research documents.
+- 3D models.
+- Educational media.
+- Other approved uploads.
+
+Separate public assets from private user files.
+
+Use signed URLs or equivalent secure access controls where appropriate.
+
+Validate uploads.
+
+Restrict file types and sizes.
+
+Do not allow arbitrary executable uploads.
+
+## IMPORTANT BACKEND RULE
+
+If a backend service cannot be connected immediately:
+
+1. Build the complete frontend.
+2. Create service interfaces.
+3. Implement a working local-first development mode.
+4. Create realistic sample data.
+5. Provide a persistent local demo where appropriate.
+6. Design database schemas.
+7. Prepare authentication interfaces.
+8. Prepare storage interfaces.
+9. Prepare API service adapters.
+10. Document exactly how to connect the production backend.
+
+Do not pretend local storage is a secure replacement for a real backend.
+
+Do not create fake authentication that claims to be production-secure.
+
+Clearly distinguish local demonstration functionality from production functionality.
+
+My preference is to use affordable infrastructure.
+
+Evaluate Firebase, Supabase, or another suitable option and choose the most practical architecture.
+
+Avoid unnecessary recurring expenses.
+
+If backend integration requires a project URL, API key, database credentials, OAuth configuration, or any other external service:
+
+STOP AND ASK ME for the required information before pretending to connect it.
+
+Do not invent API credentials.
+
+Do not request private service-role keys in frontend code.
+
+Build everything that can be completed without credentials first.
+
+# 15. API AND EXTERNAL DATA INTEGRATION
+
+The platform should be capable of integrating real scientific information.
+
+Investigate suitable public data sources.
+
+Potential sources to evaluate include:
+
+- NOAA.
+- NASA Earthdata.
+- GEBCO.
+- OBIS.
+- GBIF.
+- Ocean Biodiversity Information System.
+- Smithsonian Ocean resources.
+- Other credible marine research institutions.
+
+Evaluate the actual availability, documentation, terms, rate limits, and access requirements of each source.
+
+Do not assume every service offers a free unrestricted API.
+
+Do not integrate an API simply because it exists.
+
+Use only sources relevant to the specific feature.
+
+Create separate service adapters for each data provider.
+
+Implement:
+
+- Data validation.
+- Error handling.
+- Timeouts.
+- Request caching.
+- Rate-limit handling.
+- Retry strategies where appropriate.
+- Source attribution.
+- Data freshness information.
+- Graceful offline behavior.
+
+Do not expose private API keys.
+
+Public API keys must be handled according to the provider's actual security requirements.
+
+Use backend proxies for services requiring secret credentials.
+
+IMPORTANT:
+
+If you need any API, external account, paid service, API key, or additional configuration, clearly tell me:
+
+1. Which service is required.
+2. Why it is required.
+3. Which feature depends on it.
+4. Whether it is free or paid.
+5. Whether there is a free alternative.
+6. Exactly where I should obtain the credentials.
+7. Which environment variable names are needed.
+
+Ask me for the required information before attempting to use private credentials.
+
+However, do not stop developing unrelated features while waiting for an external service.
+
+Build the remaining functionality using properly labeled sample data and modular adapters.
+
+# 16. DATA ACCURACY AND SCIENTIFIC INTEGRITY
+
+Scientific credibility is essential.
+
+Never invent scientific facts.
+
+Never present generated content as verified scientific research.
+
+Never invent:
+
+- Research findings.
+- Species conservation classifications.
+- Ocean measurements.
+- Expedition discoveries.
+- Scientific institutions.
+- Research vessel activities.
+- Geographic coordinates.
+- Researcher identities.
+- Environmental statistics.
+
+Use credible sources.
+
+Where possible, record:
+
+- Source name.
+- Source URL.
+- Publication or collection date.
+- Dataset identifier.
+- Relevant attribution.
+- Data limitations.
+
+For uncertain information, communicate uncertainty.
+
+Distinguish between:
+
+- Verified scientific data.
+- Educational explanations.
+- Illustrative visualizations.
+- Simulated environments.
+- Sample data.
+
+The 3D environment can be artistically constructed, but factual information must remain honest.
+
+# 17. EXTREMELY IMPORTANT PERFORMANCE OPTIMIZATION
+
+The application must be as lightweight and efficient as possible.
+
+Do not sacrifice performance for unnecessary visual complexity.
+
+The goal is premium visuals with minimal computational waste.
+
+## INITIAL LOADING
+
+- Keep the initial application lightweight.
+- Load the essential interface first.
+- Lazy-load 3D environments.
+- Load large models only when needed.
+- Preload only critical assets.
+- Use proper loading states.
+- Use code splitting.
+- Avoid unnecessary dependencies.
+- Avoid downloading the entire ocean environment at startup.
+
+## 3D OPTIMIZATION
+
+Use:
+
+- Instanced meshes.
+- Shared geometries.
+- Shared materials.
+- Texture compression.
+- Draco or Meshopt model compression where beneficial.
+- KTX2 textures where appropriate.
+- Frustum culling.
+- Level of detail.
+- Adaptive pixel ratio.
+- Efficient particle systems.
+- Simplified collision geometry.
+- Reusable shaders.
+- Efficient animation systems.
+
+Avoid:
+
+- Thousands of independent draw calls.
+- Unnecessary real-time shadows.
+- Excessive transparent surfaces.
+- Unnecessary high-resolution textures.
+- Unoptimized 3D models.
+- Excessive post-processing.
+- Unnecessary animation loops.
+- React state updates on every rendered frame.
+- Memory leaks.
+- Repeated network requests.
+
+## ADAPTIVE QUALITY
+
+Implement automatic quality management.
+
+HIGH:
+Capable desktop hardware.
+
+BALANCED:
+Normal laptops and modern mobile devices.
+
+LOW:
+Lower-powered devices.
+
+Adapt:
+
+- Texture resolution.
+- Shadow quality.
+- Particle density.
+- Rendering resolution.
+- Environmental detail.
+- Post-processing.
+- Number of animated objects.
+
+Allow manual adjustment.
+
+Do not assume every visitor has a powerful GPU.
+
+Provide a professional 2D fallback if WebGL is unavailable.
+
+## PERFORMANCE MEASUREMENT
+
+Profile the real application.
+
+Measure:
+
+- Initial loading.
+- Frame rate.
+- Rendering time.
+- Memory usage.
+- Asset sizes.
+- Network requests.
+- Long-running tasks.
+
+Aim for smooth 60 FPS on capable desktop devices and reasonable performance on mobile.
+
+Do not claim universal performance guarantees.
+
+Optimize based on real profiling.
+
+# 18. RESPONSIVE DESIGN
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Do not simply shrink the desktop interface.
+
+Adapt the actual experience.
+
+Desktop:
+
+- Full interactive globe.
+- Full underwater exploration.
+- Detailed information panels.
+- Complete controls.
+
+Mobile:
+
+- Simplified 3D scenes.
+- Touch navigation.
+- Optimized models.
+- Adaptive camera.
+- Smaller interface panels.
+- Proper touch targets.
+
+Lower-powered devices:
+
+- Simplified visual effects.
+- Reduced rendering complexity.
+- Lightweight fallback.
+
+Test multiple screen sizes.
+
+Ensure no horizontal overflow.
+
+Ensure all important content is accessible.
+
+# 19. USER INTERFACE AND NAVIGATION
+
+Create a polished navigation system.
+
+Suggested primary destinations:
+
+- Explore.
+- Oceans.
+- Marine Life.
+- Expeditions.
+- Discoveries.
+- Ocean Data.
+- Conservation.
+- About.
+
+Use a restrained navigation interface.
+
+Include:
+
+- Global search.
+- Search suggestions.
+- Filters.
+- Breadcrumbs where appropriate.
+- Detail panels.
+- Modal interfaces.
+- Responsive navigation.
+- Loading indicators.
+- Empty states.
+- Error states.
+
+Every control must work.
+
+Never create buttons that only look interactive.
+
+Use consistent interaction patterns.
+
+Make the platform understandable to first-time visitors.
+
+# 20. SEARCH AND DISCOVERY SYSTEM
+
+Implement a functional global search.
+
+Search across:
+
+- Marine species.
+- Oceans.
+- Regions.
+- Expeditions.
+- Discoveries.
+- Research topics.
+- Ecosystems.
+
+Include:
+
+- Search suggestions.
+- Relevant results.
+- Filters.
+- Clear search.
+- Empty results.
+- Loading states.
+- Error states.
+
+Design the search service so it can later use a database or search engine without redesigning the interface.
+
+# 21. CONTENT MANAGEMENT AND FUTURE ADMINISTRATION
+
+Design the architecture to support future content administration.
+
+Plan for an authenticated administrator to manage:
+
+- Marine species.
+- Species images.
+- Expeditions.
+- Discoveries.
+- Research articles.
+- Data sources.
+- Educational content.
+- Media.
+- Featured destinations.
+
+Prepare suitable data structures and service interfaces.
+
+If practical without external credentials, implement a protected development-only content management interface using local demonstration data.
+
+Do not create a fake production admin security system.
+
+Production administrative permissions must be enforced on the server.
+
+Keep public content separate from private administrative operations.
+
+# 22. ACCESSIBILITY
+
+Implement accessibility from the beginning.
+
+Include:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus states.
+- Screen-reader labels.
+- Appropriate color contrast.
+- Reduced-motion support.
+- Accessible forms.
+- Alternative text.
+- Accessible charts where possible.
+- Keyboard-accessible maps and species listings.
+- Text alternatives for 3D content.
+
+Do not force visitors to interact with 3D to access important information.
+
+The entire scientific content experience must remain accessible through conventional interfaces.
+
+# 23. AUDIO
+
+Use optional environmental audio.
+
+Possible sounds:
+
+- Underwater ambience.
+- Gentle environmental movement.
+- Subtle interaction sounds.
+- Carefully selected marine recordings.
+
+Audio must never autoplay unexpectedly.
+
+Require an explicit user action before activating sound.
+
+Include volume and mute controls.
+
+Use original or properly licensed audio.
+
+# 24. SECURITY — HIGHEST PRIORITY
+
+Security must be considered throughout the entire architecture.
+
+Do not treat it as a final checklist.
+
+Implement:
+
+- Secure environment variable management.
+- No private keys in frontend code.
+- Server-side validation.
+- Input sanitization.
+- Secure authentication.
+- Correct authorization.
+- Database access restrictions.
+- Row-level security where supported.
+- Safe file uploads.
+- Rate limiting.
+- Safe error handling.
+- Dependency auditing.
+- Secure external links.
+- Appropriate CORS configuration.
+- HTTPS.
+- Secure session handling.
+- Protection against common web vulnerabilities.
+
+Use Content Security Policy and other appropriate security headers.
+
+Avoid exposing:
+
+- Database credentials.
+- Service-role keys.
+- Private API keys.
+- Authentication secrets.
+- Internal endpoints.
+- Sensitive user information.
+
+Never commit .env files.
+
+Include a .env.example with variable names and safe placeholders only.
+
+Never place secrets in GitHub.
+
+Do not log passwords, access tokens, or sensitive user information.
+
+Do not collect unnecessary personal data.
+
+If user accounts are implemented, enforce permissions server-side.
+
+Do not rely on frontend route protection as a security boundary.
+
+Audit dependencies and remove unnecessary packages.
+
+# 25. SEO AND PROFESSIONAL PRESENTATION
+
+The website must be discoverable and professionally presented.
+
+Implement:
+
+- Page titles.
+- Meta descriptions.
+- Open Graph tags.
+- Social sharing metadata.
+- Canonical URLs.
+- Favicon.
+- robots.txt.
+- sitemap.xml.
+- Semantic HTML.
+- Structured data where appropriate.
+- Descriptive headings.
+- Accessible content.
+
+Do not hide all important content inside a WebGL canvas.
+
+Make important scientific information available as HTML.
+
+# 26. ERROR HANDLING AND RELIABILITY
+
+Handle:
+
+- Missing 3D assets.
+- Failed model loading.
+- Failed API requests.
+- Invalid geographic data.
+- Missing images.
+- Database connection failures.
+- Authentication errors.
+- Storage failures.
+- Unsupported WebGL.
+- Network interruptions.
+- Invalid user input.
+- Rendering errors.
+
+Use appropriate error boundaries.
+
+Provide meaningful error messages.
+
+Implement retries where appropriate.
+
+Provide fallback content.
+
+One failed 3D model must not break the entire website.
+
+Do not silently ignore critical failures.
+
+# 27. CLEAN CODE AND SOFTWARE ENGINEERING
+
+Write extremely clean, readable, maintainable, professional code.
+
+Use TypeScript with strict mode.
+
+Use clear separation of concerns.
+
+Follow SOLID principles where appropriate.
+
+Avoid unnecessary abstractions.
+
+Avoid giant components.
+
+Avoid duplicated logic.
+
+Avoid excessive files.
+
+Avoid unnecessary dependencies.
+
+Avoid hardcoded application data.
+
+Avoid hardcoded URLs, API endpoints, credentials, configuration values, and user-facing content throughout components.
+
+Centralize configuration.
+
+Use typed data models.
+
+Use reusable components.
+
+Use proper error handling.
+
+Use predictable state management.
+
+Use clear naming conventions.
+
+Avoid excessive any types.
+
+Avoid suppressing TypeScript errors.
+
+Avoid disabling lint rules to make builds pass.
+
+Do not use deprecated APIs.
+
+Do not use insecure shortcuts.
+
+Do not leave incomplete code.
+
+Do not create placeholder implementations that appear fully functional.
+
+Use meaningful comments only where they improve understanding.
+
+Every file should have a clear responsibility.
+
+# 28. RECOMMENDED PROJECT STRUCTURE
+
+Create a clean, reasonable project structure.
+
+Do not create hundreds of files.
+
+A recommended starting structure:
+
+src/
+  app/
+    App.tsx
+    router.tsx
+    providers/
+    config/
+
+  components/
+    ui/
+    layout/
+    navigation/
+    feedback/
+    overlays/
+
+  features/
+    globe/
+    oceans/
+    exploration/
+    marine-life/
+    expeditions/
+    discoveries/
+    ocean-data/
+    conservation/
+    authentication/
+    profile/
+
+  scene/
+    core/
+    environments/
+    animals/
+    materials/
+    shaders/
+    effects/
+    controls/
+
+  services/
+    api/
+    auth/
+    database/
+    storage/
+    providers/
+
+  data/
+    species/
+    expeditions/
+    oceans/
+    discoveries/
+
+  hooks/
+  stores/
+  types/
+  utils/
+  styles/
+
+public/
+  assets/
+    models/
+    textures/
+    images/
+    audio/
+    fonts/
+
+tests/
+
+Create the necessary configuration files:
+
+- package.json.
+- tsconfig.json.
+- vite.config.ts.
+- ESLint configuration.
+- Prettier configuration.
+- .gitignore.
+- .env.example.
+- README.md.
+- LICENSE.
+
+Adapt the structure if the chosen backend or framework requires it.
+
+Keep everything easy to understand and maintain.
+
+# 29. GITHUB AND LOCAL DEVELOPMENT
+
+The project must be ready for GitHub.
+
+Include:
+
+- Clean Git repository structure.
+- Comprehensive .gitignore.
+- Proper README.
+- Environment variable documentation.
+- Setup instructions.
+- Development instructions.
+- Build instructions.
+- Testing instructions.
+- Deployment instructions.
+- Architecture documentation.
+- API integration documentation.
+- Security notes.
+- Asset attribution.
+
+The application must run locally from VS Code.
+
+I use Windows, so provide Windows-friendly instructions.
+
+The instructions must explain:
+
+1. Installing the required Node.js version.
+2. Opening the project in VS Code.
+3. Opening the terminal.
+4. Installing dependencies.
+5. Configuring environment variables.
+6. Starting the development server.
+7. Opening the local application.
+8. Running tests.
+9. Creating a production build.
+10. Troubleshooting common problems.
+
+Prefer straightforward commands.
+
+Make sure the application can run without requiring unnecessary services.
+
+Where backend configuration is optional, explain exactly which features work without it.
+
+# 30. VERCEL AND NETLIFY DEPLOYMENT
+
+Make deployment as straightforward as possible.
+
+The project must be compatible with Vercel and Netlify.
+
+Provide:
+
+- Correct build configuration.
+- Correct output directory.
+- SPA routing configuration if required.
+- Environment variable documentation.
+- Security headers.
+- Asset path configuration.
+- Caching configuration.
+- Production error handling.
+
+If a backend is included, explain which backend components are deployed separately and how the frontend communicates with them.
+
+Do not assume Vercel or Netlify automatically hosts every backend capability.
+
+Test the production build locally.
+
+Check direct URL navigation.
+
+Check that assets load correctly.
+
+Check that 3D models load correctly.
+
+Check that API integrations work when configured.
+
+Do not leave deployment configuration incomplete.
+
+# 31. COMPLETE README DOCUMENTATION
+
+Create a genuinely comprehensive README.md.
+
+It must include:
+
+- Project name.
+- Project overview.
+- Product vision.
+- Main features.
+- Technology stack.
+- Screenshots section.
+- Architecture overview.
+- Folder structure.
+- Prerequisites.
+- Installation.
+- Local development.
+- Environment variables.
+- API configuration.
+- Database configuration.
+- Authentication configuration.
+- Storage configuration.
+- Testing.
+- Production build.
+- Vercel deployment.
+- Netlify deployment.
+- GitHub instructions.
+- Security practices.
+- Performance strategy.
+- Scientific data attribution.
+- Troubleshooting.
+- Known limitations.
+- Future development possibilities.
+- License.
+
+Never write generic documentation that does not match the actual implementation.
+
+Update the README whenever the implementation changes.
+
+# 32. TESTING AND QUALITY ASSURANCE
+
+Do not stop after generating code.
+
+Actually verify the application.
+
+Run the appropriate checks.
+
+## Code quality
+
+- TypeScript.
+- ESLint.
+- Prettier.
+- Dependency compatibility.
+
+## Automated testing
+
+- Unit tests.
+- Component tests.
+- Integration tests.
+- Browser tests.
+
+## Functional testing
+
+Test:
+
+- Globe navigation.
+- Ocean selection.
+- Location selection.
+- Underwater navigation.
+- Depth controls.
+- Marine species search.
+- Species details.
+- Expedition navigation.
+- Scientific discovery pages.
+- Data visualization.
+- Authentication states.
+- Saved items.
+- Search.
+- Responsive navigation.
+- Error states.
+
+## Performance testing
+
+Test:
+
+- Initial load.
+- 3D scene loading.
+- Frame rate.
+- Memory usage.
+- Mobile rendering.
+- Asset sizes.
+- Network requests.
+
+## Security testing
+
+Check:
+
+- Secret exposure.
+- Environment variables.
+- Unsafe input.
+- Authorization.
+- File upload validation.
+- Dependency vulnerabilities.
+- Security headers.
+- API access controls.
+
+Fix errors rather than hiding them.
+
+Run the checks again after fixing issues.
+
+Do not claim a test passed unless you actually ran it.
+
+# 33. EXECUTION INSTRUCTIONS — BUILD EVERYTHING IN THIS SINGLE PROJECT TASK
+
+IMPORTANT: I do not want a proposal-only response.
+
+I do not want you to stop after producing a roadmap.
+
+I do not want you to ask for approval after every development phase.
+
+I want you to take as much time and reasoning as necessary to produce the most complete and polished working implementation possible within your available tools and environment.
+
+Work systematically, but complete the entire project in this task.
+
+First inspect the available environment and determine what files, tools, dependencies, and capabilities are available.
+
+Then:
+
+1. Establish the complete architecture.
+2. Establish the creative direction.
+3. Initialize the project.
+4. Implement the application foundation.
+5. Build the global exploration experience.
+6. Build the 3D underwater environments.
+7. Implement marine species discovery.
+8. Implement expeditions and research.
+9. Implement scientific discovery content.
+10. Implement oceanographic visualizations.
+11. Implement responsive interfaces.
+12. Implement the data architecture.
+13. Implement local-first functionality.
+14. Prepare backend integration.
+15. Implement authentication if the necessary infrastructure is available.
+16. Implement storage integration if available.
+17. Implement security protections.
+18. Optimize performance.
+19. Write documentation.
+20. Test the complete application.
+21. Fix all discovered issues.
+22. Prepare the production deployment.
+
+Do not spend the entire task describing what you intend to do.
+
+Actually build the application.
+
+If your environment supports creating and editing project files, use those capabilities directly.
+
+Do not merely give me disconnected code snippets.
+
+Create the actual project with all necessary files.
+
+If you encounter a limitation, complete everything else possible and document the limitation accurately.
+
+# 34. API AND CREDENTIAL APPROVAL RULE
+
+Before connecting any external service that requires my API key, private credentials, paid subscription, account authorization, or special configuration, ask me for the necessary information.
+
+Do not invent credentials.
+
+Do not expose secrets.
+
+Do not place private credentials in client-side code.
+
+Do not ask me to share private service-role keys in an unsafe way.
+
+Continue building all independent functionality while waiting for credentials.
+
+Where a genuine integration cannot be completed, create a clean adapter with a clearly labeled demonstration implementation.
+
+# 35. FINAL DEFINITION OF DONE
+
+The project should not be declared complete until:
+
+- The main application works.
+- The global exploration interface works.
+- Ocean navigation works.
+- Underwater environments render.
+- Marine species can be explored.
+- Species information is organized.
+- Expeditions can be explored.
+- Scientific discovery content is available.
+- Ocean data visualizations work with their configured data.
+- The application is responsive.
+- Mobile controls work.
+- Accessibility alternatives exist.
+- Performance has been measured.
+- Security has been reviewed.
+- The data architecture is maintainable.
+- Backend integration points are prepared.
+- Authentication is implemented where configured.
+- Storage is implemented where configured.
+- The application builds successfully.
+- Local development instructions work.
+- GitHub preparation is complete.
+- Vercel deployment is prepared.
+- Netlify deployment is prepared.
+- The README is complete.
+- Known limitations are documented.
+
+Do not declare success merely because the website renders.
+
+It must function as a complete product.
+
+# 36. FINAL QUALITY EXPECTATION
+
+I want something genuinely extraordinary.
+
+Imagine a visitor opening the website and being able to explore a beautifully rendered global ocean, descend into an immersive underwater world, encounter marine life, discover ecosystems, explore research expeditions, and investigate scientific information.
+
+I want the underwater environments to feel as realistic as the available technology and assets reasonably allow.
+
+I want marine animals to move naturally.
+
+I want the lighting, water atmosphere, depth, and environmental effects to feel convincing.
+
+I want the scientific information to be trustworthy.
+
+I want the user interface to be sophisticated and uncluttered.
+
+I want the code to be clean and understandable.
+
+I want the application to be lightweight and responsive.
+
+I want the architecture to support future growth.
+
+I want security to be treated as a fundamental requirement.
+
+I want the project to be easy to run locally, push to GitHub, and deploy online.
+
+Do not sacrifice engineering quality for visual effects.
+
+Do not sacrifice scientific accuracy for impressive storytelling.
+
+Do not sacrifice performance for unnecessary realism.
+
+Do not sacrifice security for convenience.
+
+Do not sacrifice accessibility for immersion.
+
+Make the best technical and creative decisions independently.
+
+Build the most complete implementation possible.
+
+**THE FINAL GOAL:**
+
+Deliver a world-class interactive ocean and marine exploration platform that feels like a genuine digital window into the world's oceans — a place where technology, science, exploration, education, and extraordinary visual experiences come together.
+
+Begin building now. Do not stop at planning. Complete the implementation, verify it, document it, and prepare it for production deployment.

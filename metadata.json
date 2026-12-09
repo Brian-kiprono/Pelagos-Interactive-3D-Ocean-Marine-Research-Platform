@@ -1,0 +1,6 @@
+{
+  "name": "Pelagos — Interactive 3D Ocean & Marine Research Platform",
+  "description": "An immersive, scientifically grounded 3D ocean exploration platform featuring an interactive global ocean globe, five physically informed 3D underwater ecosystems, marine species taxonomy, research expeditions, and oceanographic telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,99 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function getUserRole() {
+      return isSignedIn()
+        ? get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role
+        : 'guest';
+    }
+
+    function isResearcherOrAdmin() {
+      return isSignedIn() && (getUserRole() == 'researcher' || getUserRole() == 'admin');
+    }
+
+    function isAdmin() {
+      return isSignedIn() && getUserRole() == 'admin';
+    }
+
+    // User profile and private vault collections
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isOwner(userId)
+                    && request.resource.data.role == 'explorer'
+                    && request.resource.data.email is string;
+      allow update: if isOwner(userId)
+                    && (!('role' in request.resource.data) || request.resource.data.role == resource.data.role);
+      allow delete: if isOwner(userId) || isAdmin();
+
+      match /savedSpecies/{speciesId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /savedLocations/{locationId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /savedExpeditions/{expeditionId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /bookmarkedDiscoveries/{discoveryId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      match /explorationHistory/{diveId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId)
+                      && request.resource.data.maxDepthReachedM is number
+                      && request.resource.data.maxDepthReachedM >= 0
+                      && request.resource.data.maxDepthReachedM <= 11500;
+        allow delete: if isOwner(userId);
+      }
+    }
+
+    // Public catalog & research collections (read-only for clients, admin-managed)
+    match /species/{speciesId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /expeditions/{expeditionId} {
+      allow read: if true;
+      allow write: if isResearcherOrAdmin();
+    }
+
+    match /discoveries/{discoveryId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Field observations with moderation status
+    match /observations/{observationId} {
+      allow read: if resource.data.status == 'published' || (isSignedIn() && resource.data.authorId == request.auth.uid);
+      allow create: if isResearcherOrAdmin()
+                    && request.resource.data.authorId == request.auth.uid
+                    && request.resource.data.status in ['draft', 'published'];
+      allow update: if isSignedIn() && resource.data.authorId == request.auth.uid;
+      allow delete: if isAdmin() || (isSignedIn() && resource.data.authorId == request.auth.uid);
+    }
+
+    // Media upload metadata
+    match /media/{mediaId} {
+      allow read: if resource.data.isPublic == true || (isSignedIn() && resource.data.uploaderId == request.auth.uid);
+      allow create: if isSignedIn()
+                    && request.resource.data.uploaderId == request.auth.uid
+                    && request.resource.data.sizeBytes <= 52428800;
+      allow delete: if isAdmin() || (isSignedIn() && resource.data.uploaderId == request.auth.uid);
+    }
+  }
+}
